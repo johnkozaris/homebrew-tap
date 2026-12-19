@@ -1,6 +1,6 @@
 cask "kodosi" do
-  version "0.4.12"
-  sha256 "72b2f83e9bdd53c137fcc7a72f831d00dba550a55d8819043caa48475d570a12"
+  version "0.4.13"
+  sha256 "cd263af6f4440193ea8f6194c19f4b60090fc5d447c2a4c781e7cb43bc4fc568"
 
   url "https://github.com/johnkozaris/Kodosi/releases/download/v#{version}/Kodosi-#{version}.dmg"
   name "Kodosi"
